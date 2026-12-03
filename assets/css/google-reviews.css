@@ -1,0 +1,197 @@
+/**
+ * Google Connected Reviews additions.
+ *
+ * Core container, card, typography, spacing, responsive and carousel styling
+ * comes from the same Display Builder CSS used by local reviews.
+ */
+.vbril-google-reviews {
+    position: relative;
+}
+
+.vbril-google-reviews__placeholder,
+.vbril-google-reviews__heading,
+.vbril-google-reviews__status,
+.vbril-google-reviews__content,
+.vbril-google-reviews__fallback,
+.vbril-google-reviews > noscript {
+    position: relative;
+    z-index: 1;
+}
+
+.vbril-google-reviews__placeholder,
+.vbril-google-reviews__heading {
+    text-align: var(--vbril-text-align, left);
+}
+
+.varm-reviews-wrapper.vbril-google-reviews .vbril-google-reviews__title,
+.varm-reviews-wrapper.vbril-google-reviews .vbril-google-reviews__place-name {
+    margin: 0 0 .5rem;
+    color: var(--varm-text, #f8fafc) !important;
+    -webkit-text-fill-color: var(--varm-text, #f8fafc) !important;
+    font-family: inherit !important;
+    font-size: clamp(1.35rem, 3vw, 2rem);
+    font-weight: 800;
+    line-height: 1.2;
+    opacity: 1 !important;
+}
+
+.varm-reviews-wrapper.vbril-google-reviews .vbril-google-reviews__privacy,
+.varm-reviews-wrapper.vbril-google-reviews .vbril-google-reviews__selection,
+.varm-reviews-wrapper.vbril-google-reviews .vbril-google-reviews__status,
+.varm-reviews-wrapper.vbril-google-reviews .vbril-google-reviews__blocked {
+    margin: .35rem 0;
+    color: var(--varm-muted, #94a3b8) !important;
+    -webkit-text-fill-color: var(--varm-muted, #94a3b8) !important;
+    font-family: inherit !important;
+    font-size: max(13px, calc(var(--vbril-font-size, 16px) * .9));
+    line-height: 1.6;
+    opacity: 1 !important;
+}
+
+.vbril-google-reviews__load {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    margin-top: 1rem;
+    padding: 11px 22px;
+    appearance: none;
+    border: 1px solid var(--varm-primary, #00c8ff);
+    border-radius: 999px;
+    background: var(--varm-primary, #00c8ff);
+    color: #04111f;
+    font: inherit;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+.vbril-google-reviews__load:focus-visible {
+    outline: 3px solid var(--varm-primary, #00c8ff);
+    outline-offset: 3px;
+}
+
+.vbril-google-reviews__load[disabled] {
+    cursor: wait;
+    opacity: .68;
+}
+
+.vbril-google-reviews__status:not(:empty) {
+    margin: 1rem 0;
+}
+
+.vbril-google-reviews__heading {
+    margin-bottom: 1rem;
+}
+
+.vbril-google-reviews__grid {
+    margin-top: 0;
+}
+
+.vbril-google-review__author-name {
+    text-decoration: none;
+}
+
+.vbril-google-review__author-name:hover,
+.vbril-google-review__author-name:focus {
+    text-decoration: underline;
+}
+
+.vbril-google-review__rating {
+    flex-wrap: wrap;
+}
+
+.vbril-google-review__rating-value,
+.vbril-google-review__translation,
+.vbril-google-review__visit {
+    color: var(--varm-muted, #94a3b8);
+    font-size: max(12px, calc(var(--vbril-font-size, 16px) * .78));
+}
+
+.vbril-google-review__translation {
+    margin: .75rem 0 .35rem;
+}
+
+.vbril-google-review__original {
+    margin-top: .55rem;
+    color: var(--vbril-review-color, var(--varm-text, #f8fafc));
+}
+
+.vbril-google-review__original summary {
+    color: var(--varm-primary, #00c8ff);
+    cursor: pointer;
+    font-size: max(12px, calc(var(--vbril-font-size, 16px) * .82));
+}
+
+.vbril-google-review__original-text {
+    margin-top: .55rem;
+    color: var(--vbril-review-color, var(--varm-text, #f8fafc));
+    font-size: var(--vbril-font-size, 16px);
+    line-height: 1.65;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.vbril-google-review__action-links {
+    display: inline-flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    gap: .75rem;
+}
+
+.vbril-google-review__actions a,
+.vbril-google-reviews__place-links a,
+.vbril-google-provider {
+    color: var(--varm-primary, #00c8ff);
+}
+
+.vbril-google-reviews__place-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    margin-top: 1rem;
+    font-size: max(12px, calc(var(--vbril-font-size, 16px) * .82));
+}
+
+.vbril-google-reviews__attribution {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: .2rem;
+    margin-top: 1rem;
+    padding-top: .75rem;
+    border-top: 1px solid var(--varm-border, #1f3b57);
+    color: var(--varm-muted, #94a3b8);
+    font-family: Roboto, Arial, sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: normal;
+}
+
+.vbril-google-maps-attribution {
+    white-space: nowrap;
+    color: inherit;
+}
+
+.vbril-google-reviews__fallback:not([hidden]) {
+    margin-top: 1rem;
+}
+
+.vbril-google-reviews__fallback .varm-empty-state {
+    margin: 0;
+}
+
+.vbril-google-reviews-notice {
+    margin: 1rem 0;
+    padding: .75rem 1rem;
+    border-left: 4px solid #dba617;
+    background: #fff8e5;
+    color: #2d3748;
+}
+
+@media (max-width: 600px) {
+    .vbril-google-review__action-links {
+        width: 100%;
+        justify-content: flex-start;
+    }
+}
